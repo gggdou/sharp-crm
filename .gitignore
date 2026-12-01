@@ -48,3 +48,4 @@ ops/nginx/temp/
 
 ### 后端运行日志（logback LOG_PATH 默认 ./logs）###
 backend/**/logs/
+RESUME.md
